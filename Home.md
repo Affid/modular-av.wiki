@@ -1,1 +1,38 @@
-Welcome to the modular-av wiki!
+Modular A/V is voice and video for Foundry VTT (v14 and later), built from
+modules you pick: a core, the service your table talks through, the look
+of the camera dock, and effects for your microphone and camera.
+
+It reconnects by itself, never shows a state it isn't in (a mute that
+isn't applied, a blur that isn't running), and keeps your server's secret
+away from players.
+
+## Start here
+
+- [Getting started](Getting-Started): install in one go with the starter
+  set, or pick your own modules.
+- [Choosing a service](Choosing-a-Service): peer to peer, LiveKit or
+  Jitsi, and what each asks of you.
+- [Module map](Module-Map): which module needs which, in one diagram.
+- [Moving from LiveKit AVClient](Moving-from-LiveKit-AVClient): what
+  comes along and what doesn't.
+
+## The modules
+
+| Module                      | What it does                                         | Page                                     |
+| --------------------------- | ---------------------------------------------------- | ---------------------------------------- |
+| `modular-av`                | The core: needed by all the others                   | [Plan your modules](Plan-Your-Modules)   |
+| `modular-av-p2p`            | Calls directly between browsers, for small tables    | [P2P](P2P)                               |
+| `modular-av-livekit`        | Calls over LiveKit Cloud or your own LiveKit server  | [LiveKit](LiveKit)                       |
+| `modular-av-jitsi`          | Calls over your own Jitsi Meet server                | [Jitsi](Jitsi)                           |
+| `modular-av-dock`           | The camera dock, voice panel and settings window     | [Dock and themes](Dock-and-Themes)       |
+| `modular-av-dock-vines`     | A theme for the dock: vine leaves around the cameras | [Dock and themes](Dock-and-Themes)       |
+| `modular-av-mic-denoise`    | Noise cancellation: RNNoise, Speex or GTCRN          | [Noise cancellation](Noise-Cancellation) |
+| `modular-av-cam-background` | Blurs or replaces your camera's background           | [Camera background](Camera-Background)   |
+| `modular-av-starter-set`    | Installs the modules most tables start with          | [Getting started](Getting-Started)       |
+
+## When something goes wrong
+
+- [Troubleshooting](Troubleshooting): what the dock's messages mean and
+  what to do about them.
+- [Privacy and security](Privacy-and-Security): what goes where.
+- Found a bug? [Open an issue](https://github.com/Affid/modular-av/issues).

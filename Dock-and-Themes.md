@@ -1,0 +1,70 @@
+`modular-av-dock` is the face of Modular A/V: a Discord-like camera dock
+with a voice panel, a voice and video settings window, and badges in the
+player list. Without it, Foundry's own camera dock shows the call.
+
+Manifest URL:
+
+```
+https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock/module.json
+```
+
+Choose it in Modular A/V's settings: **Cameras shown by** (for the world,
+and per player) and **Voice and video settings window**.
+[Plan your modules](Plan-Your-Modules) does this for you when you apply a
+plan with the dock in it.
+
+## Where the cameras go
+
+- **Docked** beside Foundry's sidebar, or **floating**, as a grid or with
+  one player in focus.
+- **In a window of its own** (Picture-in-Picture), in Chrome and Edge.
+- **Scattered over the screen**: each camera on its own, against a corner
+  or an edge or wherever you drag it, resized as you like, by mouse or
+  keyboard. Foundry's sidebar, controls, hotbar and chat stay clear.
+
+A GM can save a scattered arrangement as a scene's layout for everyone. A
+player who moves a camera there keeps their own arrangement, and can go
+back to the scene's.
+
+Each player's layout is kept per player, across devices.
+
+## The voice panel
+
+Mute, deafen, camera, your input level and sensitivity, and the effects
+other modules add ([Noise cancellation](Noise-Cancellation),
+[Camera background](Camera-Background)).
+
+## Players
+
+Who is speaking, muted, deafened or blocked; a volume per player; and a
+menu for GMs. Deafened is what that player says of themselves: it can't
+be checked.
+
+## Themes
+
+Other modules add themes. Each player picks one in **Voice & Video
+Settings, Appearance**, or follows the world's theme, which a GM sets
+there too. A theme only restyles the dock: mute, deafen, speaking,
+blocked and connection states always show.
+
+### Vines
+
+`modular-av-dock-vines` puts vine leaves around each camera, growing from
+the corner it sits in, with a soft green glow while someone speaks and
+grey leaves while they're muted. It suits the scattered layout best, and
+works in every layout. Its leaves stay still when your system asks for
+reduced motion.
+
+```
+https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-vines/module.json
+```
+
+### Making a theme
+
+A theme is a small Foundry module that registers with the dock's API. The
+guide is in the repository:
+[docs/dock-theming.md](https://github.com/Affid/modular-av/blob/main/docs/dock-theming.md).
+
+## Accessibility
+
+The dock works by keyboard and with screen readers.

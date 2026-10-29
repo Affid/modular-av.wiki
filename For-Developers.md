@@ -1,0 +1,32 @@
+The developer documentation lives in the repository, next to the code it
+describes, so it changes with it:
+
+| Document                                                                                   | What's in it                                          |
+| ------------------------------------------------------------------------------------------ | ----------------------------------------------------- |
+| [README](https://github.com/Affid/modular-av#for-developers)                               | Packages, Foundry ids, the commands to build and test |
+| [docs/HANDOFF.md](https://github.com/Affid/modular-av/blob/main/docs/HANDOFF.md)           | The design and the reasons behind it                  |
+| [docs/dock-theming.md](https://github.com/Affid/modular-av/blob/main/docs/dock-theming.md) | Making a theme for the dock                           |
+| [docs/LOCAL-SETUP.md](https://github.com/Affid/modular-av/blob/main/docs/LOCAL-SETUP.md)   | A local Foundry and Chrome for the end-to-end tests   |
+| [docs/RELEASING.md](https://github.com/Affid/modular-av/blob/main/docs/RELEASING.md)       | How releases are made                                 |
+
+## How it fits together
+
+- `@modular-av/api` holds the types every module builds against.
+- The core (`modular-av`) replaces Foundry's A/V client and runs the
+  call. Services, camera UIs, settings windows and effects register with
+  it; it owns what must hold whatever they do (mute, blocks, camera
+  effects keeping the camera off).
+- Services (`modular-av-p2p`, `modular-av-livekit`, `modular-av-jitsi`)
+  carry the call; a world runs one.
+- UIs (`modular-av-dock`) show it; themes (`modular-av-dock-vines`)
+  restyle the dock through its theme API.
+- Effects (`modular-av-mic-denoise`, `modular-av-cam-background`) process
+  the microphone or camera in the browser.
+
+The [Module map](Module-Map) shows which module requires which.
+
+## Licence
+
+MIT. No code under the Hippocratic License; third-party code is listed in
+[THIRD-PARTY-NOTICES.md](https://github.com/Affid/modular-av/blob/main/THIRD-PARTY-NOTICES.md)
+and in each module's own notices.

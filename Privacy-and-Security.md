@@ -1,0 +1,46 @@
+## Secrets stay with the GM
+
+Your LiveKit API secret, or your Jitsi app secret, is kept only in the
+browsers of the GMs who enter it, never in the world's settings. Players
+get short-lived tokens, signed for them alone by a GM's browser, for this
+world's room only.
+
+With LiveKit, a token allows a player to send only what the GM's
+permissions allow, so the server enforces a GM's block. With P2P and
+Jitsi, everyone else's browser refuses a blocked player's audio or video.
+
+## What the core guarantees
+
+Whatever the other modules do:
+
+- Mute applies to what is sent, in every state of the connection.
+- A GM's block is enforced by every player's browser.
+- A camera effect that isn't running keeps the camera off: your camera is
+  never sent without it.
+- The dock never shows a state that isn't so: a mute that isn't applied,
+  a blur that isn't running.
+
+## Where audio and video go
+
+- **P2P**: directly between players' browsers, or through your TURN relay
+  if you set one. Without a relay, players' browsers learn each other's IP
+  addresses; **Send everything through the relay server** prevents that.
+- **LiveKit**: through LiveKit Cloud or your own LiveKit server.
+- **Jitsi**: through your Jitsi server. lib-jitsi-meet's analytics,
+  statistics and log collection stay off.
+
+Noise cancellation and camera backgrounds run in your browser; no audio
+or video goes anywhere for them, and their files come with the modules.
+
+Krisp, once released, will be the exception: it downloads LiveKit's
+package and models, and reports its use to your LiveKit Cloud project.
+See [Noise cancellation](Noise-Cancellation).
+
+## The one request to GitHub
+
+When a GM opens [Plan your modules](Plan-Your-Modules), and at most once a
+day when a GM loads the world, the GM's browser asks GitHub
+(`raw.githubusercontent.com`) for the list of Modular A/V modules, as
+Foundry's own update checks do. GitHub sees that browser's address; no
+cookies or page address go with it. Players never ask. Turn **Check
+GitHub for module updates** off in the core's settings to stop it.
