@@ -18,12 +18,19 @@ flowchart BT
     dock["modular-av-dock"]
   end
 
+  subgraph mixer["Audio mixer: optional"]
+    audiomixer["modular-av-audio-mixer"]
+  end
+
   subgraph theme["Theme: one, optional"]
     vines["modular-av-dock-vines"]
   end
 
   subgraph effects["Effects: any number, optional"]
     denoise["modular-av-mic-denoise"]
+    reverb["modular-av-audio-reverb"]
+    echo["modular-av-audio-echo"]
+    eq["modular-av-audio-eq"]
     cambg["modular-av-cam-background"]
     krisp["modular-av-livekit-krisp<br/>(not released yet)"]
   end
@@ -34,11 +41,21 @@ flowchart BT
   dock --> core
   vines --> dock
   denoise --> core
+  reverb --> core
+  echo --> core
+  eq --> core
+  audiomixer --> core
+  audiomixer -.-> dock
   cambg --> core
   krisp --> core
   krisp --> livekit
   core -.-> dock
 ```
+
+The audio mixer and the voice effects don't require each other. The
+mixer draws whichever effects a world runs, and another mixer could draw
+the same effects. Without a mixer, reverb, echo and EQ are reachable only
+from the core's API: the dock offers noise cancellation alone.
 
 Without the dock, Foundry's own camera dock shows the call. The core
 conflicts with LiveKit AVClient (`avclient-livekit`): Foundry won't

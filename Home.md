@@ -1,6 +1,7 @@
 Modular A/V is voice and video for Foundry VTT (v14 and later), built from
 modules you pick: a core, the service your table talks through, the look
-of the camera dock, and effects for your microphone and camera.
+of the camera dock, effects for your microphone and camera, and a mixer
+for your voice.
 
 It reconnects by itself, never shows a state it isn't in (a mute that
 isn't applied, a blur that isn't running), and keeps your server's secret
@@ -18,17 +19,21 @@ away from players.
 
 ## The modules
 
-| Module                      | What it does                                         | Page                                     |
-| --------------------------- | ---------------------------------------------------- | ---------------------------------------- |
-| `modular-av`                | The core: needed by all the others                   | [Plan your modules](Plan-Your-Modules)   |
-| `modular-av-p2p`            | Calls directly between browsers, for small tables    | [P2P](P2P)                               |
-| `modular-av-livekit`        | Calls over LiveKit Cloud or your own LiveKit server  | [LiveKit](LiveKit)                       |
-| `modular-av-jitsi`          | Calls over your own Jitsi Meet server                | [Jitsi](Jitsi)                           |
-| `modular-av-dock`           | The camera dock, voice panel and settings window     | [Dock and themes](Dock-and-Themes)       |
-| `modular-av-dock-vines`     | A theme for the dock: vine leaves around the cameras | [Dock and themes](Dock-and-Themes)       |
-| `modular-av-mic-denoise`    | Noise cancellation: RNNoise, Speex or GTCRN          | [Noise cancellation](Noise-Cancellation) |
-| `modular-av-cam-background` | Blurs or replaces your camera's background           | [Camera background](Camera-Background)   |
-| `modular-av-starter-set`    | Installs the modules most tables start with          | [Getting started](Getting-Started)       |
+| Module                      | What it does                                                     | Page                                     |
+| --------------------------- | ---------------------------------------------------------------- | ---------------------------------------- |
+| `modular-av`                | The core: needed by all the others                               | [Plan your modules](Plan-Your-Modules)   |
+| `modular-av-p2p`            | Calls directly between browsers, for small tables                | [P2P](P2P)                               |
+| `modular-av-livekit`        | Calls over LiveKit Cloud or your own LiveKit server              | [LiveKit](LiveKit)                       |
+| `modular-av-jitsi`          | Calls over your own Jitsi Meet server                            | [Jitsi](Jitsi)                           |
+| `modular-av-dock`           | The camera dock, voice panel and settings window                 | [Dock and themes](Dock-and-Themes)       |
+| `modular-av-dock-vines`     | A theme for the dock: vine leaves around the cameras             | [Dock and themes](Dock-and-Themes)       |
+| `modular-av-mic-denoise`    | Noise cancellation: RNNoise, Speex or GTCRN                      | [Noise cancellation](Noise-Cancellation) |
+| `modular-av-audio-mixer`    | A window for your voice's effects; GMs change the table's voices | [Audio mixer](Audio-Mixer)               |
+| `modular-av-audio-reverb`   | A reverb for your voice                                          | [Voice effects](Voice-Effects)           |
+| `modular-av-audio-echo`     | An echo for your voice                                           | [Voice effects](Voice-Effects)           |
+| `modular-av-audio-eq`       | A three band equalizer for your voice                            | [Voice effects](Voice-Effects)           |
+| `modular-av-cam-background` | Blurs or replaces your camera's background                       | [Camera background](Camera-Background)   |
+| `modular-av-starter-set`    | Installs the modules most tables start with                      | [Getting started](Getting-Started)       |
 
 ## When something goes wrong
 

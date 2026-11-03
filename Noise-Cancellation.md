@@ -1,7 +1,8 @@
 `modular-av-mic-denoise` removes background noise from your microphone,
-in your browser. Each player picks a model in the voice panel or the
-voice and video settings (**Noise cancellation**); it is off until they
-do.
+in your browser. Each player picks a model in the voice panel, the
+voice and video settings (**Noise cancellation**) or the
+[Audio mixer](Audio-Mixer), where it runs before the voice gate; it is
+off until they do.
 
 Manifest URL:
 
@@ -16,7 +17,8 @@ https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-mic-deno
 | GTCRN   | Medium (about 5%)          | Removes most; may crackle on a slow computer |
 
 - Your browser's own noise suppression is turned off while a model runs:
-  the two would fight each other.
+  the two would fight each other. Its echo cancellation and gain control
+  stay on.
 - If a model stops working, you are heard without it, and the dock says
   so.
 - The models' files come with the module; no audio leaves your browser

@@ -29,12 +29,28 @@ Whatever the other modules do:
 - **Jitsi**: through your Jitsi server. lib-jitsi-meet's analytics,
   statistics and log collection stay off.
 
-Noise cancellation and camera backgrounds run in your browser; no audio
-or video goes anywhere for them, and their files come with the modules.
+Noise cancellation, the voice effects and camera backgrounds run in
+your browser; no audio or video goes anywhere for them, and their files
+come with the modules.
 
 Krisp, once released, will be the exception: it downloads LiveKit's
 package and models, and reports its use to your LiveKit Cloud project.
 See [Noise cancellation](Noise-Cancellation).
+
+## The audio mixer
+
+- **Test my voice** stays in your browser: the recording is played back
+  to you and kept nowhere. While it runs muted, the table hears nothing.
+- **Presets** are kept with your Foundry user, which every player's
+  browser can read, so don't put anything private in a preset's name.
+- **GMs see your chain** while a GM has the mixer's **The table** tab
+  open: which effects run, where, how loud, their settings, and any
+  warnings. Not your devices, and no audio. Your browser answers only
+  GMs, and stops 30 seconds after the GM's window closes.
+- **A GM can change how you sound** by laying a preset over yours. You
+  get a notice, and can refuse that change or keep GMs out of your voice
+  for good. What a GM's change can't do is send your voice while you are
+  muted: mute holds as always.
 
 ## The one request to GitHub
 

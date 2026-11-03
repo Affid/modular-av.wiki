@@ -31,8 +31,10 @@ Each player's layout is kept per player, across devices.
 ## The voice panel
 
 Mute, deafen, camera, your input level and sensitivity, and the effects
-other modules add ([Noise cancellation](Noise-Cancellation),
-[Camera background](Camera-Background)).
+other modules add: [Noise cancellation](Noise-Cancellation) and
+[Camera background](Camera-Background). Other voice effects, such as
+reverb and echo, are set in the [Audio mixer](Audio-Mixer), which opens
+from here and from the settings window's **Voice** tab.
 
 ## Players
 

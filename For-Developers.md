@@ -1,13 +1,15 @@
 The developer documentation lives in the repository, next to the code it
 describes, so it changes with it:
 
-| Document                                                                                   | What's in it                                          |
-| ------------------------------------------------------------------------------------------ | ----------------------------------------------------- |
-| [README](https://github.com/Affid/modular-av#for-developers)                               | Packages, Foundry ids, the commands to build and test |
-| [docs/HANDOFF.md](https://github.com/Affid/modular-av/blob/main/docs/HANDOFF.md)           | The design and the reasons behind it                  |
-| [docs/dock-theming.md](https://github.com/Affid/modular-av/blob/main/docs/dock-theming.md) | Making a theme for the dock                           |
-| [docs/LOCAL-SETUP.md](https://github.com/Affid/modular-av/blob/main/docs/LOCAL-SETUP.md)   | A local Foundry and Chrome for the end-to-end tests   |
-| [docs/RELEASING.md](https://github.com/Affid/modular-av/blob/main/docs/RELEASING.md)       | How releases are made                                 |
+| Document                                                                                     | What's in it                                          |
+| -------------------------------------------------------------------------------------------- | ----------------------------------------------------- |
+| [README](https://github.com/Affid/modular-av#for-developers)                                 | Packages, Foundry ids, the commands to build and test |
+| [docs/HANDOFF.md](https://github.com/Affid/modular-av/blob/main/docs/HANDOFF.md)             | The design and the reasons behind it                  |
+| [docs/dock-theming.md](https://github.com/Affid/modular-av/blob/main/docs/dock-theming.md)   | Making a theme for the dock                           |
+| [docs/voice-routing.md](https://github.com/Affid/modular-av/blob/main/docs/voice-routing.md) | The voice channel: places, the gate, sends and levels |
+| [docs/audio-mixer.md](https://github.com/Affid/modular-av/blob/main/docs/audio-mixer.md)     | The audio mixer: presets, reports and GM layers       |
+| [docs/LOCAL-SETUP.md](https://github.com/Affid/modular-av/blob/main/docs/LOCAL-SETUP.md)     | A local Foundry and Chrome for the end-to-end tests   |
+| [docs/RELEASING.md](https://github.com/Affid/modular-av/blob/main/docs/RELEASING.md)         | How releases are made                                 |
 
 ## How it fits together
 
@@ -20,8 +22,13 @@ describes, so it changes with it:
   carry the call; a world runs one.
 - UIs (`modular-av-dock`) show it; themes (`modular-av-dock-vines`)
   restyle the dock through its theme API.
-- Effects (`modular-av-mic-denoise`, `modular-av-cam-background`) process
-  the microphone or camera in the browser.
+- Effects (`modular-av-mic-denoise`, `modular-av-audio-reverb`,
+  `modular-av-audio-echo`, `modular-av-audio-eq`,
+  `modular-av-cam-background`) process the microphone or camera in the
+  browser. The core owns where an audio effect runs and how loud; an
+  effect declares its settings as controls, which any UI can draw.
+- The audio mixer (`modular-av-audio-mixer`) is one such UI, for the
+  voice channel.
 
 The [Module map](Module-Map) shows which module requires which.
 

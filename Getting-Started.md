@@ -38,7 +38,7 @@ later, or add others, as with any Foundry module.
 ## Your own pick
 
 You need the core, one service and, for the Discord-like dock, the dock.
-Effects and themes are optional. The [Module map](Module-Map) shows what
+Effects, the audio mixer and themes are optional. The [Module map](Module-Map) shows what
 needs what, and [Choosing a service](Choosing-a-Service) helps with the
 service.
 
@@ -66,6 +66,10 @@ module, which ones the world runs, and gives the links for the rest.
 | `modular-av-dock`           | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock/module.json`           |
 | `modular-av-dock-vines`     | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-vines/module.json`     |
 | `modular-av-mic-denoise`    | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-mic-denoise/module.json`    |
+| `modular-av-audio-mixer`    | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-mixer/module.json`    |
+| `modular-av-audio-reverb`   | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-reverb/module.json`   |
+| `modular-av-audio-echo`     | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-echo/module.json`     |
+| `modular-av-audio-eq`       | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-eq/module.json`       |
 | `modular-av-cam-background` | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-cam-background/module.json` |
 | `modular-av-starter-set`    | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-starter-set/module.json`    |
 

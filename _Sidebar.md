@@ -14,10 +14,12 @@
 - [LiveKit](LiveKit)
 - [Jitsi](Jitsi)
 
-**Cameras and effects**
+**Cameras, voice and effects**
 
 - [Dock and themes](Dock-and-Themes)
 - [Noise cancellation](Noise-Cancellation)
+- [Audio mixer](Audio-Mixer)
+- [Voice effects](Voice-Effects)
 - [Camera background](Camera-Background)
 
 **Help**

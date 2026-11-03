@@ -10,12 +10,14 @@ Nothing changes in the world until you apply your plan.
 The call is drawn as a chain of stages, with what the world runs now
 (**On air**) beside your next setup:
 
-| Stage   | Takes                | For                        |
-| ------- | -------------------- | -------------------------- |
-| Effects | Optional, any number | Clean up sound and picture |
-| Service | Required, one        | Carry the call             |
-| Cameras | Optional, one        | Show the faces             |
-| Theme   | Optional, one        | Dress the dock             |
+| Stage   | Takes                | For                                                 |
+| ------- | -------------------- | --------------------------------------------------- |
+| Effects | Optional, any number | Clean up sound and picture, shape the voice, mix it |
+| Service | Required, one        | Carry the call                                      |
+| Cameras | Optional, one        | Show the faces                                      |
+| Theme   | Optional, one        | Dress the dock                                      |
+
+The [Audio mixer](Audio-Mixer) is planned with the effects.
 
 Each module is shown as running, installed but off, not installed, or
 built in (Foundry's own camera dock).

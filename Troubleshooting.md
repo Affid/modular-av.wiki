@@ -37,6 +37,23 @@ don't help, the browser console (F12) usually says more.
 | A microphone effect failed; your microphone goes on without it | You are heard without noise cancellation. Pick the model again, or another one.                        |
 | Your camera effect failed, so your camera stays off            | See [Camera background](Camera-Background); turn the effect off to show your camera.                   |
 
+## Audio mixer
+
+| Message                                                               | What to do                                                                                                                       |
+| --------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Effects are modules of their own, and none is enabled in this world   | A GM enables effect modules, from [Plan your modules](Plan-Your-Modules) or Manage Modules.                                      |
+| {effect} rings on ahead of the voice gate                             | Move the reverb or echo to the sends: before the gate it holds the gate open, then gets cut.                                     |
+| {effect} is on a send, so your voice is heard twice                   | Move it before or after the gate: it isn't made for a send.                                                                      |
+| {effect} runs after the voice gate, so the gate still hears the noise | Move noise cancellation before the gate.                                                                                         |
+| Channel stays at 100% until a send is running to carry it             | Turn a send on, or leave Channel at 100%.                                                                                        |
+| This browser can't turn your voice fully off cleanly                  | Keep Channel above 0%, or use Chrome or Edge, which can.                                                                         |
+| Failed. You are heard without it.                                     | The effect stopped. Turn it off and on again; the browser console says why.                                                      |
+| Skipped, not in this world, or not available in this browser          | The preset names an effect this world lacks or this browser can't run. The rest of the preset applies.                           |
+| Your GM changed your voice                                            | A GM laid a preset over yours. **Not for me** in the mixer refuses it.                                                           |
+| Part of it can't run here                                             | Your browser can't run one of the effects in the GM's change. The rest applies.                                                  |
+| Test my voice: it needs a microphone in the call                      | Join the call with a microphone first.                                                                                           |
+| The audio mixer couldn't load                                         | Reload the page. If it keeps happening, [open an issue](https://github.com/Affid/modular-av/issues) with the console's messages. |
+
 ## Plan your modules
 
 - **Couldn't reach GitHub**: the GM's browser couldn't fetch the list of
