@@ -28,9 +28,7 @@ flowchart BT
 
   subgraph effects["Effects: any number, optional"]
     denoise["modular-av-mic-denoise"]
-    reverb["modular-av-audio-reverb"]
-    echo["modular-av-audio-echo"]
-    eq["modular-av-audio-eq"]
+    voice["modular-av-audio-reverb<br/>modular-av-audio-echo<br/>modular-av-audio-eq"]
     cambg["modular-av-cam-background"]
     krisp["modular-av-livekit-krisp<br/>(not released yet)"]
   end
@@ -41,9 +39,7 @@ flowchart BT
   dock --> core
   vines --> dock
   denoise --> core
-  reverb --> core
-  echo --> core
-  eq --> core
+  voice --> core
   audiomixer --> core
   audiomixer -.-> dock
   cambg --> core
