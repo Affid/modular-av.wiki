@@ -1,4 +1,5 @@
-Three modules shape how your voice sounds: a reverb, an echo and an EQ.
+Four modules shape how your voice sounds: a reverb, an echo, an EQ and a
+radio.
 Each is a module of its own: enable the ones your table wants. They run
 in your browser, and no audio leaves it for them.
 
@@ -58,6 +59,28 @@ https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-eq
 | Low  | Below 200 Hz | -12 dB to 12 dB | 0 dB      |
 | Mid  | Around 1 kHz | -12 dB to 12 dB | 0 dB      |
 | High | Above 4 kHz  | -12 dB to 12 dB | 0 dB      |
+
+## Radio
+
+`modular-av-audio-radio`: a walkie-talkie. A squad on comms, a ship's
+intercom, a spirit on a crystal set. It cuts your voice down to the
+narrow band a radio carries (300 Hz to 3 kHz), crackles under it, and
+gives a burst of squelch when you stop talking. It starts after the voice
+gate, so the gate still hears your clean voice.
+
+```
+https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-radio/module.json
+```
+
+| Setting | What it does                                             | Starts at |
+| ------- | -------------------------------------------------------- | --------- |
+| Drive   | How hard your voice is pushed into the radio's clipping  | 50%       |
+| Static  | Hiss under your voice, louder as you are                 | 30%       |
+| Squelch | The burst of noise when a transmission ends, 0% for none | 50%       |
+
+Static only sounds while you speak. The squelch comes when the voice gate
+closes or you let go of push to talk, so with your microphone always on
+there is none.
 
 ## If one stops working
 

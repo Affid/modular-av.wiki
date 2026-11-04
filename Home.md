@@ -32,6 +32,7 @@ away from players.
 | `modular-av-audio-reverb`   | A reverb for your voice                                          | [Voice effects](Voice-Effects)           |
 | `modular-av-audio-echo`     | An echo for your voice                                           | [Voice effects](Voice-Effects)           |
 | `modular-av-audio-eq`       | A three band equalizer for your voice                            | [Voice effects](Voice-Effects)           |
+| `modular-av-audio-radio`    | A walkie-talkie for your voice: static and squelch               | [Voice effects](Voice-Effects)           |
 | `modular-av-cam-background` | Blurs or replaces your camera's background                       | [Camera background](Camera-Background)   |
 | `modular-av-starter-set`    | Installs the modules most tables start with                      | [Getting started](Getting-Started)       |
 

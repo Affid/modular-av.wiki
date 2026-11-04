@@ -10,8 +10,8 @@ https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-mi
 
 The mixer holds no effects. It mixes the effect modules your world has
 turned on: [Noise cancellation](Noise-Cancellation) and the
-[voice effects](Voice-Effects) (reverb, echo and EQ). With none enabled,
-it says so.
+[voice effects](Voice-Effects) (reverb, echo, EQ and the radio). With
+none enabled, it says so.
 
 Open it from the dock's voice panel, the **Voice** tab of the voice and
 video settings window, or the mixer's own entry in Foundry's module
@@ -25,7 +25,7 @@ On top, your voice's path as cards, place by place:
 | --------------- | --------------------------------------------------------------------------------------------------------------------------------- |
 | Before the gate | What cleans up your voice before the voice gate listens: noise cancellation, EQ                                                   |
 | The voice gate  | Opens while you speak, with its live level. It is the core's, always there                                                        |
-| After the gate  | What shapes your voice once the gate has let it through                                                                           |
+| After the gate  | What shapes your voice once the gate has let it through: the radio                                                                |
 | Sends           | What rings on beside your voice after you stop speaking: reverb, echo. The gate closing doesn't cut them off unless you choose so |
 
 - **+** in a place adds an effect from a list you can search.
