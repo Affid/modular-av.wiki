@@ -17,7 +17,14 @@ plan with the dock in it.
 
 - **Docked** beside Foundry's sidebar, or **floating**, as a grid or with
   one player in focus.
-- **In a window of its own** (Picture-in-Picture), in Chrome and Edge.
+- **In a window of its own**: a normal window you can drag to another
+  monitor and put full screen with the button in its title bar. Allow
+  popups for your Foundry site if the browser blocks it.
+- **In a window always on top** (Picture-in-Picture), in Chrome and Edge:
+  it stays above every other window, but browsers don't let it go full
+  screen.
+
+Either window closes when you close or leave Foundry's page.
 - **Scattered over the screen**: each camera on its own, against a corner
   or an edge or wherever you drag it, resized as you like, by mouse or
   keyboard. Foundry's sidebar, controls, hotbar and chat stay clear.
