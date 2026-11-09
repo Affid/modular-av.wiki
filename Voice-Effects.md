@@ -1,5 +1,5 @@
-Four modules shape how your voice sounds: a reverb, an echo, an EQ and a
-radio.
+Five modules shape how your voice sounds: a reverb, an echo, an EQ, a
+radio and a mic boost.
 Each is a module of its own: enable the ones your table wants. They run
 in your browser, and no audio leaves it for them.
 
@@ -81,6 +81,31 @@ https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-ra
 Static only sounds while you speak. The squelch comes when the voice gate
 closes or you let go of push to talk, so with your microphone always on
 there is none.
+
+## Mic boost
+
+`modular-av-audio-boost`: raises a quiet microphone, such as a laptop's
+built-in one, for everyone, and evens out its peaks so a laugh doesn't
+drown the table. It starts before the voice gate, so the gate hears the
+raised voice, and uses the browser's own compressor, so it takes next to
+nothing.
+
+```
+https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-boost/module.json
+```
+
+| Setting  | What it does                                               | Range      | Starts at |
+| -------- | ---------------------------------------------------------- | ---------- | --------- |
+| Boost    | How much louder your voice goes out                        | 0 to 24 dB | 6 dB      |
+| Even out | How hard loud moments are brought down, raising quiet ones | 0% to 100% | 50%       |
+
+A limiter comes last, so a boosted shout can't clip. A boost raises the
+room's noise too; [noise cancellation](Noise-Cancellation), which runs
+first, keeps it down.
+
+To make one other player louder for you alone, without them doing
+anything, use their volume in the dock instead: it goes up to 200% (see
+[Dock and themes](Dock-and-Themes#players)).
 
 ## If one stops working
 

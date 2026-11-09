@@ -39,7 +39,10 @@ from here and from the settings window's **Voice** tab.
 ## Players
 
 Who is speaking, muted, deafened or blocked; a volume per player; and a
-menu for GMs. Deafened is what that player says of themselves: it can't
+menu for GMs. The volume goes up to 200%, for a player on a quiet
+microphone: above 100% they are boosted on your computer only, through a
+limiter so they can't clip. A page you opened without clicking anything
+may play them at 100% until your first click. Deafened is what that player says of themselves: it can't
 be checked.
 
 ## Themes

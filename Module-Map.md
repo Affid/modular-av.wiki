@@ -28,7 +28,7 @@ flowchart BT
 
   subgraph effects["Effects: any number, optional"]
     denoise["modular-av-mic-denoise"]
-    voice["modular-av-audio-reverb<br/>modular-av-audio-echo<br/>modular-av-audio-eq<br/>modular-av-audio-radio"]
+    voice["modular-av-audio-reverb<br/>modular-av-audio-echo<br/>modular-av-audio-eq<br/>modular-av-audio-radio<br/>modular-av-audio-boost"]
     cambg["modular-av-cam-background"]
     krisp["modular-av-livekit-krisp<br/>(not released yet)"]
   end
@@ -50,8 +50,8 @@ flowchart BT
 
 The audio mixer and the voice effects don't require each other. The
 mixer draws whichever effects a world runs, and another mixer could draw
-the same effects. Without a mixer, reverb, echo, EQ and the radio are
-reachable only from the core's API: the dock offers noise cancellation
+the same effects. Without a mixer, reverb, echo, EQ, the radio and the
+mic boost are reachable only from the core's API: the dock offers noise cancellation
 alone.
 
 Without the dock, Foundry's own camera dock shows the call. The core

@@ -37,6 +37,13 @@ don't help, the browser console (F12) usually says more.
 | A microphone effect failed; your microphone goes on without it | You are heard without noise cancellation. Pick the model again, or another one.                        |
 | Your camera effect failed, so your camera stays off            | See [Camera background](Camera-Background); turn the effect off to show your camera.                   |
 
+- **Another player is too quiet**: raise their volume in their menu in the
+  dock; above 100% they are boosted for you alone. Or they can turn on the
+  [mic boost](Voice-Effects#mic-boost), which raises them for everyone.
+- **Your camera looks soft to the others**: the browser opens most cameras
+  at 640x480. Pick a higher **Resolution** in the voice and video settings
+  window's **Video** tab; a camera that can't do it stays at its best.
+
 ## Audio mixer
 
 | Message                                                               | What to do                                                                                                                       |
