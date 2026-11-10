@@ -5,7 +5,7 @@ describes, so it changes with it:
 | -------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
 | [README](https://github.com/Affid/modular-av#for-developers)                                 | Packages, Foundry ids, the commands to build and test    |
 | [docs/ARCHITECTURE.md](https://github.com/Affid/modular-av/blob/main/docs/ARCHITECTURE.md)   | How the core and the modules fit together, with diagrams |
-| [docs/HANDOFF.md](https://github.com/Affid/modular-av/blob/main/docs/HANDOFF.md)             | The design log: the reasons behind it                    |
+| [docs/ROADMAP.md](https://github.com/Affid/modular-av/blob/main/docs/ROADMAP.md)             | What is left before 1.0, and open items                  |
 | [docs/dock-theming.md](https://github.com/Affid/modular-av/blob/main/docs/dock-theming.md)   | Making a theme for the dock                              |
 | [docs/voice-routing.md](https://github.com/Affid/modular-av/blob/main/docs/voice-routing.md) | The voice channel: places, the gate, sends and levels    |
 | [docs/audio-mixer.md](https://github.com/Affid/modular-av/blob/main/docs/audio-mixer.md)     | The audio mixer: presets, reports and GM layers          |
