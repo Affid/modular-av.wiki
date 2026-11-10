@@ -7,6 +7,7 @@ an arrow from a box means every module in it. A dotted arrow is a
 recommendation: Foundry offers it, you may leave it out.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   core(["core"])
 
@@ -61,6 +62,7 @@ The starter set is a module with no code that requires four modules and
 recommends a fifth, so one install brings a whole setup.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TB
   starter(["starter-set"])
   core["core"]

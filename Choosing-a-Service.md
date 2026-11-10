@@ -18,6 +18,7 @@ With LiveKit or Jitsi every browser sends once, to the server, which
 passes it on.
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
   subgraph p2p["P2P: four players, six links"]
     direction LR
