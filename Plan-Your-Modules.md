@@ -10,6 +10,8 @@ Nothing changes in the world until you apply your plan.
 The call is drawn as a chain of stages, with what the world runs now
 (**On air**) beside your next setup:
 
+![Plan your modules: what is on air in a row on top, and the next setup below as stages for effects, the service and the cameras](images/plan-your-modules.png)
+
 | Stage   | Takes                | For                                                 |
 | ------- | -------------------- | --------------------------------------------------- |
 | Effects | Optional, any number | Clean up sound and picture, shape the voice, mix it |

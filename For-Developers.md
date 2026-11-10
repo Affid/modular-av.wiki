@@ -1,15 +1,16 @@
 The developer documentation lives in the repository, next to the code it
 describes, so it changes with it:
 
-| Document                                                                                     | What's in it                                          |
-| -------------------------------------------------------------------------------------------- | ----------------------------------------------------- |
-| [README](https://github.com/Affid/modular-av#for-developers)                                 | Packages, Foundry ids, the commands to build and test |
-| [docs/HANDOFF.md](https://github.com/Affid/modular-av/blob/main/docs/HANDOFF.md)             | The design and the reasons behind it                  |
-| [docs/dock-theming.md](https://github.com/Affid/modular-av/blob/main/docs/dock-theming.md)   | Making a theme for the dock                           |
-| [docs/voice-routing.md](https://github.com/Affid/modular-av/blob/main/docs/voice-routing.md) | The voice channel: places, the gate, sends and levels |
-| [docs/audio-mixer.md](https://github.com/Affid/modular-av/blob/main/docs/audio-mixer.md)     | The audio mixer: presets, reports and GM layers       |
-| [docs/LOCAL-SETUP.md](https://github.com/Affid/modular-av/blob/main/docs/LOCAL-SETUP.md)     | A local Foundry and Chrome for the end-to-end tests   |
-| [docs/RELEASING.md](https://github.com/Affid/modular-av/blob/main/docs/RELEASING.md)         | How releases are made                                 |
+| Document                                                                                     | What's in it                                             |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| [README](https://github.com/Affid/modular-av#for-developers)                                 | Packages, Foundry ids, the commands to build and test    |
+| [docs/ARCHITECTURE.md](https://github.com/Affid/modular-av/blob/main/docs/ARCHITECTURE.md)   | How the core and the modules fit together, with diagrams |
+| [docs/HANDOFF.md](https://github.com/Affid/modular-av/blob/main/docs/HANDOFF.md)             | The design log: the reasons behind it                    |
+| [docs/dock-theming.md](https://github.com/Affid/modular-av/blob/main/docs/dock-theming.md)   | Making a theme for the dock                              |
+| [docs/voice-routing.md](https://github.com/Affid/modular-av/blob/main/docs/voice-routing.md) | The voice channel: places, the gate, sends and levels    |
+| [docs/audio-mixer.md](https://github.com/Affid/modular-av/blob/main/docs/audio-mixer.md)     | The audio mixer: presets, reports and GM layers          |
+| [docs/LOCAL-SETUP.md](https://github.com/Affid/modular-av/blob/main/docs/LOCAL-SETUP.md)     | A local Foundry and Chrome for the end-to-end tests      |
+| [docs/RELEASING.md](https://github.com/Affid/modular-av/blob/main/docs/RELEASING.md)         | How releases are made                                    |
 
 ## How it fits together
 
@@ -24,6 +25,7 @@ describes, so it changes with it:
   restyle the dock through its theme API.
 - Effects (`modular-av-mic-denoise`, `modular-av-audio-reverb`,
   `modular-av-audio-echo`, `modular-av-audio-eq`,
+  `modular-av-audio-radio`, `modular-av-audio-boost`,
   `modular-av-cam-background`) process the microphone or camera in the
   browser. The core owns where an audio effect runs and how loud; an
   effect declares its settings as controls, which any UI can draw.

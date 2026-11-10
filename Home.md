@@ -7,6 +7,8 @@ It reconnects by itself, never shows a state it isn't in (a mute that
 isn't applied, a blur that isn't running), and keeps your server's secret
 away from players.
 
+![Four players' cameras scattered over Foundry's screen, each framed in vine leaves by the vines theme](images/dock-scattered-vines.png)
+
 ## Start here
 
 - [Getting started](Getting-Started): install in one go with the starter

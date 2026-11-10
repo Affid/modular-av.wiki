@@ -11,6 +11,38 @@ in Modular A/V's settings (**Voice and video service**) or in
 | Players see each other's IP   | Yes, unless everything goes through TURN | No                                     | No                         |
 | A GM's block is enforced by   | Everyone else's browser                  | The server, through the player's token | Everyone else's browser    |
 
+## How the call travels
+
+With P2P every browser sends its voice and camera to each of the others.
+With LiveKit or Jitsi every browser sends once, to the server, which
+passes it on.
+
+```mermaid
+flowchart LR
+  subgraph p2p["P2P: four players, six links"]
+    direction LR
+    a1((A)) <--> b1((B))
+    a1 <--> c1((C))
+    a1 <--> d1((D))
+    b1 <--> c1
+    b1 <--> d1
+    c1 <--> d1
+  end
+
+  subgraph server["LiveKit or Jitsi: four players, four links"]
+    direction LR
+    s[Server]
+    a2((A)) <--> s
+    b2((B)) <--> s
+    c2((C)) <--> s
+    d2((D)) <--> s
+  end
+```
+
+That is why P2P gets heavy past about six players: each one more adds a
+link to everybody, and every browser encodes and uploads its camera once
+per other player.
+
 ## Which one?
 
 - **Small table, nothing to run:** P2P. Each browser sends to each of the

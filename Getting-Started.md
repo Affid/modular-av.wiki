@@ -70,6 +70,8 @@ module, which ones the world runs, and gives the links for the rest.
 | `modular-av-audio-reverb`   | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-reverb/module.json`   |
 | `modular-av-audio-echo`     | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-echo/module.json`     |
 | `modular-av-audio-eq`       | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-eq/module.json`       |
+| `modular-av-audio-radio`    | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-radio/module.json`    |
+| `modular-av-audio-boost`    | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-boost/module.json`    |
 | `modular-av-cam-background` | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-cam-background/module.json` |
 | `modular-av-starter-set`    | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-starter-set/module.json`    |
 
@@ -96,5 +98,6 @@ sensitivity, the voice gate's fallback, your camera's resolution, the mic
 boost's level, the camera effects you turn on, blur and Krisp quality,
 and your devices.
 
-When you first load a game after the update, what this browser kept
-before moves to your user once, unless your user already has its own.
+If you used Modular A/V before version 0.12, what this browser kept
+moves to your user once, the first time you load a game, unless your
+user already has its own.

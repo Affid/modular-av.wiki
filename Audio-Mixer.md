@@ -21,6 +21,8 @@ settings.
 
 On top, your voice's path as cards, place by place:
 
+![The audio mixer: noise cancellation and EQ before the gate, the radio after it, echo and reverb on the sends, and a fader for each level](images/audio-mixer.png)
+
 | Place           | What runs there                                                                                                                   |
 | --------------- | --------------------------------------------------------------------------------------------------------------------------------- |
 | Before the gate | What cleans up your voice before the voice gate listens: noise cancellation, EQ, mic boost                                        |

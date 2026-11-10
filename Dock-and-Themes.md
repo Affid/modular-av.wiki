@@ -15,6 +15,10 @@ plan with the dock in it.
 
 ## Where the cameras go
 
+The button at the top of the dock moves it:
+
+![The dock on the left of Foundry's screen with four cameras, and its menu of places open](images/dock-placement-menu.png)
+
 - **Docked** beside Foundry's sidebar, or **floating**, as a grid or with
   one player in focus.
 - **In a window of its own**: a normal window you can drag to another
@@ -23,11 +27,11 @@ plan with the dock in it.
 - **In a window always on top** (Picture-in-Picture), in Chrome and Edge:
   it stays above every other window, but browsers don't let it go full
   screen.
-
-Either window closes when you close or leave Foundry's page.
 - **Scattered over the screen**: each camera on its own, against a corner
   or an edge or wherever you drag it, resized as you like, by mouse or
   keyboard. Foundry's sidebar, controls, hotbar and chat stay clear.
+
+Either window closes when you close or leave Foundry's page.
 
 A GM can save a scattered arrangement as a scene's layout for everyone. A
 player who moves a camera there keeps their own arrangement, and can go
@@ -66,6 +70,8 @@ the corner it sits in, with a soft green glow while someone speaks and
 grey leaves while they're muted. It suits the scattered layout best, and
 works in every layout. Its leaves stay still when your system asks for
 reduced motion.
+
+![Cameras scattered to the corners of the screen, with vine leaves around each](images/dock-scattered-vines.png)
 
 ```
 https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-vines/module.json
