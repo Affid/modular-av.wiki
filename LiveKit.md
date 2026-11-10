@@ -19,7 +19,24 @@ https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-livekit/
 3. If the world has more than one service enabled, choose LiveKit in
    Modular A/V's settings (**Voice and video service**).
 
+![The module's settings: the server URL, and the API key and secret kept in this browser only](images/settings-livekit.png)
+
 ## How players join
+
+```mermaid
+sequenceDiagram
+  participant P as Player's browser
+  participant F as Foundry server
+  participant G as GM's browser
+  participant S as LiveKit or Jitsi server
+
+  P->>F: token request
+  F->>G: request, stamped with the player's user id
+  Note over G: Signs a short-lived token<br/>for that player and this world's room
+  G->>F: token
+  F->>P: token
+  P->>S: joins with the token
+```
 
 The secret never leaves the GM's browser. A player's browser asks a GM's
 for a token; the GM's browser signs a short-lived one for that player

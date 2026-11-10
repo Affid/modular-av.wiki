@@ -10,6 +10,10 @@ Manifest URL:
 https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-cam-background/module.json
 ```
 
+| As it is                                                                      | Blur                                                                     | Replace                                                                                     |
+| ----------------------------------------------------------------------------- | ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- |
+| ![A player's camera with the room behind them](images/cam-background-off.png) | ![The same camera with the room blurred](images/cam-background-blur.png) | ![The same camera with a bookshelf in place of the room](images/cam-background-replace.png) |
+
 ## Options
 
 - **Blur**, with a strength from light to strong.

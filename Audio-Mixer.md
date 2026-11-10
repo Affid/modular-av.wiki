@@ -81,6 +81,8 @@ chain as they see it, with each effect's settings as text, their
 warnings, and whether they took your change. It is read only: only that
 player can change their own setup.
 
+![The table tab: a preset to apply to everyone or one player, and Player1's chain below it](images/audio-mixer-table.png)
+
 **Change the table's voices** lays one of your saved presets over a
 player's setup, such as a cave echo for a scene underground:
 

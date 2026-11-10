@@ -5,6 +5,21 @@ browsers of the GMs who enter it, never in the world's settings. Players
 get short-lived tokens, signed for them alone by a GM's browser, for this
 world's room only.
 
+```mermaid
+sequenceDiagram
+  participant P as Player's browser
+  participant F as Foundry server
+  participant G as GM's browser
+  participant S as LiveKit or Jitsi server
+
+  P->>F: token request
+  F->>G: request, stamped with the player's user id
+  Note over G: Signs a short-lived token<br/>for that player and this world's room
+  G->>F: token
+  F->>P: token
+  P->>S: joins with the token
+```
+
 With LiveKit, a token allows a player to send only what the GM's
 permissions allow, so the server enforces a GM's block. With P2P and
 Jitsi, everyone else's browser refuses a blocked player's audio or video.

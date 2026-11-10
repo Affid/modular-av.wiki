@@ -49,6 +49,8 @@ token with `JICOFO_ENABLE_AUTH=0`.
 2. If the world has more than one service enabled, choose Jitsi in
    Modular A/V's settings (**Voice and video service**).
 
+![The module's settings: the server's address and domains, and the app id and secret kept in this browser only](images/settings-jitsi.png)
+
 ## How players join
 
 The secret never leaves the GM's browser. A player's browser asks a GM's

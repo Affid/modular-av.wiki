@@ -41,13 +41,21 @@ Each player's layout is kept per player, across devices.
 
 ## The voice panel
 
+![The voice panel: the connection, then mute, deafen, camera, the audio mixer, settings and leave](images/voice-panel.png)
+
 Mute, deafen, camera, your input level and sensitivity, and the effects
 other modules add: [Noise cancellation](Noise-Cancellation) and
 [Camera background](Camera-Background). Other voice effects, such as
 reverb and echo, are set in the [Audio mixer](Audio-Mixer), which opens
 from here and from the settings window's **Voice** tab.
 
+The settings button opens the voice and video settings window:
+
+![The settings window's Voice tab: devices, input mode, noise cancellation and the audio mixer](images/settings-voice.png)
+
 ## Players
+
+![A GM's menu for one player: their volume, hiding them, and blocking their voice or video](images/player-menu.png)
 
 Who is speaking, muted, deafened or blocked; a volume per player; and a
 menu for GMs. The volume goes up to 200%, for a player on a quiet
