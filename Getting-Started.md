@@ -82,3 +82,19 @@ Foundry's Audio/Video settings (conference mode, devices, push to talk,
 relay server) are still where you set those. Modular A/V replaces the
 client underneath, so it can't run alongside another A/V client module
 such as LiveKit AVClient: enable only one.
+
+## Your settings follow you
+
+What you set up as a player is kept with your Foundry user, on the
+server, so it follows you to another browser, another computer, or the
+same game at another address: the voice effects you turn on and how they
+run, their values, the audio mixer's preset, your camera background's
+strength and image, and your volume for each other player.
+
+What belongs to the machine stays with that browser: your microphone's
+sensitivity, the voice gate's fallback, your camera's resolution, the mic
+boost's level, the camera effects you turn on, blur and Krisp quality,
+and your devices.
+
+When you first load a game after the update, what this browser kept
+before moves to your user once, unless your user already has its own.

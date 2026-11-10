@@ -103,6 +103,10 @@ A limiter comes last, so a boosted shout can't clip. A boost raises the
 room's noise too; [noise cancellation](Noise-Cancellation), which runs
 first, keeps it down.
 
+Boost stays with this browser, since it depends on how quiet this
+computer's microphone is. Even out follows you to another browser (see
+[Your settings follow you](Getting-Started#your-settings-follow-you)).
+
 To make one other player louder for you alone, without them doing
 anything, use their volume in the dock instead: it goes up to 200% (see
 [Dock and themes](Dock-and-Themes#players)).
