@@ -1,50 +1,47 @@
 Every module needs the core. Beyond that, a world takes one service, at
 most one camera UI and one dock theme, and any number of effects.
 
-An arrow points from a module to what it requires. A dotted arrow is a
+Names are short here: `dock` is `modular-av-dock`, `core` is
+`modular-av` itself. An arrow points from a module to what it requires;
+an arrow from a box means every module in it. A dotted arrow is a
 recommendation: Foundry offers it, you may leave it out.
 
 ```mermaid
-flowchart BT
-  core["modular-av<br/>(core)"]
+flowchart TB
+  core(["core"])
 
   subgraph services["Service: one, required"]
-    p2p["modular-av-p2p"]
-    livekit["modular-av-livekit"]
-    jitsi["modular-av-jitsi"]
+    p2p["p2p"]
+    livekit["livekit"]
+    jitsi["jitsi"]
   end
 
   subgraph cameras["Cameras: one, optional"]
-    dock["modular-av-dock"]
-  end
-
-  subgraph mixer["Audio mixer: optional"]
-    audiomixer["modular-av-audio-mixer"]
+    dock["dock"]
   end
 
   subgraph theme["Theme: one, optional"]
-    vines["modular-av-dock-vines"]
+    vines["dock-vines"]
   end
 
   subgraph effects["Effects: any number, optional"]
-    denoise["modular-av-mic-denoise"]
-    voice["modular-av-audio-reverb<br/>modular-av-audio-echo<br/>modular-av-audio-eq<br/>modular-av-audio-radio<br/>modular-av-audio-boost"]
-    cambg["modular-av-cam-background"]
-    krisp["modular-av-livekit-krisp<br/>(not released yet)"]
+    denoise["mic-denoise"]
+    cambg["cam-background"]
+    voice["audio-reverb<br/>audio-echo<br/>audio-eq<br/>audio-radio<br/>audio-boost"]
+    krisp["livekit-krisp<br/>(not released)"]
   end
 
-  p2p --> core
-  livekit --> core
-  jitsi --> core
-  dock --> core
+  subgraph mixer["Audio mixer: optional"]
+    audiomixer["audio-mixer"]
+  end
+
+  services --> core
+  cameras --> core
+  effects --> core
+  mixer --> core
   vines --> dock
-  denoise --> core
-  voice --> core
-  audiomixer --> core
-  audiomixer -.-> dock
-  cambg --> core
-  krisp --> core
   krisp --> livekit
+  audiomixer -.-> dock
   core -.-> dock
 ```
 
@@ -64,13 +61,13 @@ The starter set is a module with no code that requires four modules and
 recommends a fifth, so one install brings a whole setup.
 
 ```mermaid
-flowchart BT
-  starter["modular-av-starter-set"]
-  core["modular-av"]
-  dock["modular-av-dock"]
-  livekit["modular-av-livekit"]
-  denoise["modular-av-mic-denoise"]
-  cambg["modular-av-cam-background"]
+flowchart TB
+  starter(["starter-set"])
+  core["core"]
+  dock["dock"]
+  livekit["livekit"]
+  denoise["mic-denoise"]
+  cambg["cam-background"]
 
   starter --> core
   starter --> dock
