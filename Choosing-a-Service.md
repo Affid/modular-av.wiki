@@ -10,6 +10,7 @@ in Modular A/V's settings (**Voice and video service**) or in
 | GM online for players to join | No                                       | Yes                                    | Yes                        |
 | Players see each other's IP   | Yes, unless everything goes through TURN | No                                     | No                         |
 | A GM's block is enforced by   | Everyone else's browser                  | The server, through the player's token | Everyone else's browser    |
+| A screen share's sound        | Yes                                      | Yes                                    | No, the picture only       |
 
 ## How the call travels
 

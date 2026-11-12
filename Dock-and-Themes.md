@@ -43,7 +43,8 @@ Each player's layout is kept per player, across devices.
 
 ![The voice panel: the connection, then mute, deafen, camera, the audio mixer, settings and leave](images/voice-panel.png)
 
-Mute, deafen, camera, your input level and sensitivity, and the effects
+Mute, deafen, camera, [screen sharing](Screen-Sharing), your input
+level and sensitivity, and the effects
 other modules add: [Noise cancellation](Noise-Cancellation) and
 [Camera background](Camera-Background). Other voice effects, such as
 reverb and echo, are set in the [Audio mixer](Audio-Mixer), which opens

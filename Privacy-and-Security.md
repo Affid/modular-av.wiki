@@ -44,6 +44,12 @@ Whatever the other modules do:
 - **Jitsi**: through your Jitsi server. lib-jitsi-meet's analytics,
   statistics and log collection stay off.
 
+A [screen share](Screen-Sharing) goes the same way, to everyone in the
+call. Sharing a whole screen or the browser window shows your Foundry
+tab too, and for a GM that includes what only GMs see: share another
+window or a tab instead. GMs can limit sharing to Gamemasters, or turn it
+off, with **Who may share their screen**.
+
 Noise cancellation, the voice effects and camera backgrounds run in
 your browser; no audio or video goes anywhere for them, and their files
 come with the modules.

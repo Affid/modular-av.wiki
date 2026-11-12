@@ -17,6 +17,7 @@
 **Cameras, voice and effects**
 
 - [Dock and themes](Dock-and-Themes)
+- [Screen sharing](Screen-Sharing)
 - [Noise cancellation](Noise-Cancellation)
 - [Audio mixer](Audio-Mixer)
 - [Voice effects](Voice-Effects)
