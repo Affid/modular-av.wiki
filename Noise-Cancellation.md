@@ -24,14 +24,30 @@ https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-mic-deno
 - The models' files come with the module; no audio leaves your browser
   for them.
 
-## Krisp (not released yet)
+## Krisp
 
-`modular-av-livekit-krisp` will add LiveKit's Krisp filter to the same
+`modular-av-livekit-krisp` adds LiveKit's Krisp filter to the same
 choice, offered only while the call goes through LiveKit Cloud, which
-licenses Krisp to its projects. It is held back from releases for now.
+licenses Krisp to its projects. It isn't shown on a self-hosted LiveKit
+server or with P2P. It requires `modular-av` and `modular-av-livekit`, and
+LiveKit has confirmed in writing that this module may load Krisp for its
+users.
 
-When it comes, it will download `@livekit/krisp-noise-filter` from npm
-through jsDelivr, pinned to a fixed hash, and Krisp will report its use
-to your LiveKit Cloud project (the room, the player's Foundry user id and
-how long it ran). No audio leaves the browser for it beyond the call
-itself.
+Manifest URL:
+
+```
+https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-livekit-krisp/module.json
+```
+
+- **Krisp model quality** (per device): low, medium (default) or high.
+  Higher removes more noise and takes more of the computer; it applies the
+  next time Krisp starts.
+- When a player turns Krisp on, their browser downloads
+  `@livekit/krisp-noise-filter` from npm through jsDelivr, accepted only
+  if it matches a fixed hash, and Krisp then downloads its models from
+  LiveKit. Both are cached; a network that blocks either makes Krisp
+  fail, and the player is heard without it.
+- Krisp reports its use to your LiveKit Cloud project: the room's name
+  and id, the player's Foundry user id and how long it ran. No audio
+  leaves the browser for it beyond the call itself. GMs who don't want
+  that can leave the module off.

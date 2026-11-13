@@ -29,7 +29,7 @@ flowchart TB
     denoise["mic-denoise"]
     cambg["cam-background"]
     voice["audio-reverb<br/>audio-echo<br/>audio-eq<br/>audio-radio<br/>audio-boost"]
-    krisp["livekit-krisp<br/>(not released)"]
+    krisp["livekit-krisp<br/>(LiveKit Cloud)"]
   end
 
   subgraph mixer["Audio mixer: optional"]

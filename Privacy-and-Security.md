@@ -54,8 +54,8 @@ Noise cancellation, the voice effects and camera backgrounds run in
 your browser; no audio or video goes anywhere for them, and their files
 come with the modules.
 
-Krisp, once released, will be the exception: it downloads LiveKit's
-package and models, and reports its use to your LiveKit Cloud project.
+Krisp is the exception: it downloads LiveKit's package and models, and
+reports its use to your LiveKit Cloud project.
 See [Noise cancellation](Noise-Cancellation).
 
 ## The audio mixer

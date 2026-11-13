@@ -23,10 +23,10 @@ describes, so it changes with it:
   carry the call; a world runs one.
 - UIs (`modular-av-dock`) show it; themes (`modular-av-dock-vines`)
   restyle the dock through its theme API.
-- Effects (`modular-av-mic-denoise`, `modular-av-audio-reverb`,
-  `modular-av-audio-echo`, `modular-av-audio-eq`,
-  `modular-av-audio-radio`, `modular-av-audio-boost`,
-  `modular-av-cam-background`) process the microphone or camera in the
+- Effects (`modular-av-mic-denoise`, `modular-av-livekit-krisp`,
+  `modular-av-audio-reverb`, `modular-av-audio-echo`,
+  `modular-av-audio-eq`, `modular-av-audio-radio`,
+  `modular-av-audio-boost`, `modular-av-cam-background`) process the microphone or camera in the
   browser. The core owns where an audio effect runs and how loud; an
   effect declares its settings as controls, which any UI can draw.
 - The audio mixer (`modular-av-audio-mixer`) is one such UI, for the

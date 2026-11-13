@@ -57,6 +57,7 @@ See [Moving from LiveKit AVClient](Moving-from-LiveKit-AVClient).
 
 ## Krisp
 
-Krisp, LiveKit Cloud's noise filter, will come as
-`modular-av-livekit-krisp`. It isn't released yet; see
+Krisp, LiveKit Cloud's noise filter, comes as
+`modular-av-livekit-krisp`, with LiveKit's permission. It is offered only
+while the call goes through LiveKit Cloud; see
 [Noise cancellation](Noise-Cancellation).

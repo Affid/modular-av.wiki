@@ -49,7 +49,6 @@ Mute, hide and volume settings were Foundry's own and stay as they were.
   while Modular A/V signs them in a GM's browser with a key you hold.
   Move to LiveKit Cloud or your own LiveKit server, or use P2P.
 - Breakout rooms, the external A/V client and music mode.
-- Krisp, until its module is released.
 - Volumes above 100% and players muted only for you: set them again in
   the dock.
 

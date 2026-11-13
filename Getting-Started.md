@@ -66,6 +66,7 @@ module, which ones the world runs, and gives the links for the rest.
 | `modular-av-dock`           | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock/module.json`           |
 | `modular-av-dock-vines`     | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-vines/module.json`     |
 | `modular-av-mic-denoise`    | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-mic-denoise/module.json`    |
+| `modular-av-livekit-krisp`  | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-livekit-krisp/module.json`  |
 | `modular-av-audio-mixer`    | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-mixer/module.json`    |
 | `modular-av-audio-reverb`   | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-reverb/module.json`   |
 | `modular-av-audio-echo`     | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-echo/module.json`     |
