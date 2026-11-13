@@ -39,9 +39,11 @@ Manifest URL:
 https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-livekit-krisp/module.json
 ```
 
-- **Krisp model quality** (per device): low, medium (default) or high.
-  Higher removes more noise and takes more of the computer; it applies the
-  next time Krisp starts.
+- **Krisp model quality** (per device): low, medium (default) or high,
+  under the noise cancellation choice while Krisp is picked, in the voice
+  panel and in the voice and video settings. Higher removes more noise and
+  takes more of the computer; it applies the next time Krisp starts (turn
+  it off and on).
 - When a player turns Krisp on, their browser downloads
   `@livekit/krisp-noise-filter` from npm through jsDelivr, accepted only
   if it matches a fixed hash, and Krisp then downloads its models from
