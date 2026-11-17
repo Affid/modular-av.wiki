@@ -32,6 +32,10 @@ describes, so it changes with it:
 - The audio mixer (`modular-av-audio-mixer`) is one such UI, for the
   voice channel.
 
+A module that transcribes, captions or records gets players' voices
+through `api.media.audio`, with each player's consent; see
+[A participant's sound](https://github.com/Affid/modular-av/blob/main/packages/api/README.md#a-participants-sound).
+
 The [Module map](Module-Map) shows which module requires which.
 
 ## Licence

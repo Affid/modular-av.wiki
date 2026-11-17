@@ -50,6 +50,12 @@ other modules add: [Noise cancellation](Noise-Cancellation) and
 reverb and echo, are set in the [Audio mixer](Audio-Mixer), which opens
 from here and from the settings window's **Voice** tab.
 
+When a module asks for your voice (a transcriber, live captions), a line
+under the connection says so: "Transcriber wants your voice", or how many
+modules want it. It opens the list of those modules, where you allow or
+refuse each one. See
+[Modules that receive your voice](Privacy-and-Security#modules-that-receive-your-voice).
+
 The settings button opens the voice and video settings window:
 
 ![The settings window's Voice tab: devices, input mode, noise cancellation and the audio mixer](images/settings-voice.png)
@@ -64,6 +70,9 @@ microphone: above 100% they are boosted on your computer only, through a
 limiter so they can't clip. A page you opened without clicking anything
 may play them at 100% until your first click. Deafened is what that player says of themselves: it can't
 be checked.
+
+An ear on a player's camera and in the player list means their browser
+runs a module receiving voices; its tooltip says whose.
 
 ## Themes
 

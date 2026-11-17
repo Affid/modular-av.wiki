@@ -73,6 +73,40 @@ See [Noise cancellation](Noise-Cancellation).
   for good. What a GM's change can't do is send your voice while you are
   muted: mute holds as always.
 
+## Modules that receive your voice
+
+Some modules transcribe, caption or record a session. They ask Modular
+A/V for a copy of a player's voice, and you decide:
+
+- **You're asked first.** The first time a module on someone's browser
+  asks for your voice, a dialog asks you: **Allow** or **Refuse**. Until
+  you allow it, that module gets nothing. Closing the dialog without
+  answering leaves it unanswered; you're asked again the next time it
+  starts.
+- **Answers are per module, on each person's browser.** Allowing the
+  GM's transcriber doesn't allow another player's copy of it.
+- **Change your mind** in the dock's list (below), or in **Configure
+  Settings › Modular A/V › Voices for modules**. There you can also
+  choose what modules you haven't answered get: **Ask me** (the
+  default), **Allow** or **Refuse**, and forget all your answers.
+- **You're told each time** a module starts receiving your voice or your
+  screen's sound, and when one you refused asks again.
+- **Everyone sees who receives voices.** An ear in the player list (and,
+  with the dock, on their camera) marks a player whose browser runs such
+  a module. Its tooltip names the module, whom it receives, who refused
+  and who hasn't answered.
+
+![The dock's list of modules that asked for your voice: one waiting, one allowed, one refused](images/voices-list.png)
+
+What a module receives is a copy of what that browser already plays of
+you, or, for your own browser, what you send: never more than the call
+already carries, and nothing while you're muted. A module that records
+must tell the people it records.
+
+These choices are kept by Modular A/V in every browser, but a module is
+code running in the page: one that goes around Modular A/V, or a browser
+someone changed, isn't bound by them. Install only modules you trust.
+
 ## The one request to GitHub
 
 When a GM opens [Plan your modules](Plan-Your-Modules), and at most once a
