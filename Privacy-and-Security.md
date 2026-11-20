@@ -42,7 +42,11 @@ Whatever the other modules do:
   addresses; **Send everything through the relay server** prevents that.
 - **LiveKit**: through LiveKit Cloud or your own LiveKit server.
 - **Jitsi**: through your Jitsi server. lib-jitsi-meet's analytics,
-  statistics and log collection stay off.
+  statistics and log collection stay off. On an open server (joined by
+  its room link, with no tokens), anyone with the link can join the room
+  and see and hear the call: they get no tile in Foundry, and GMs see a
+  notice. Keep the link private. Foundry, not the server, says who each
+  player is there, so no player can take another's place.
 
 A [screen share](Screen-Sharing) goes the same way, to everyone in the
 call. Sharing a whole screen or the browser window shows your Foundry

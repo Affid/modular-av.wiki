@@ -4,16 +4,16 @@ don't help, the browser console (F12) usually says more.
 
 ## Joining the call
 
-| Message                                                      | What to do                                                                                                                     |
-| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
-| Waiting for a GM to let you join                             | LiveKit and Jitsi need a GM online: a GM's browser signs each player's token. Ask a GM to load the world.                      |
-| Enter the service's key in this browser's module settings    | The GM's browser has no key or secret for the service. They are kept per browser: enter them in each browser a GM uses.        |
-| No voice and video service module is enabled                 | Enable a service (P2P, LiveKit or Jitsi); [Plan your modules](Plan-Your-Modules) shows which are installed.                    |
-| The service refused to let you in                            | Check the server address, key and secret in the service's settings. For Jitsi, check the app id and secret match the server's. |
-| The call is full                                             | P2P's **Most players in a call** is reached. Rejoin when someone leaves, or raise the limit.                                   |
-| This browser can't join the call                             | The browser lacks what calls need. Use a current Chrome, Edge or other Chromium browser.                                       |
-| The call went on in another tab or window                    | You opened the world twice. Close one of them.                                                                                 |
-| Another module replaced Modular A/V's voice and video client | Another A/V module is enabled, such as LiveKit AVClient. Enable only one.                                                      |
+| Message                                                      | What to do                                                                                                                                                                          |
+| ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Waiting for a GM to let you join                             | LiveKit and Jitsi with tokens need a GM online: a GM's browser signs each player's token. Ask a GM to load the world.                                                               |
+| Enter the service's key in this browser's module settings    | The GM's browser has no key or secret for the service. They are kept per browser: enter them in each browser a GM uses.                                                             |
+| No voice and video service module is enabled                 | Enable a service (P2P, LiveKit or Jitsi); [Plan your modules](Plan-Your-Modules) shows which are installed.                                                                         |
+| The service refused to let you in                            | Check the server address, key and secret in the service's settings. For Jitsi with tokens, check the app id and secret match the server's; for an open server, check the room link. |
+| The call is full                                             | P2P's **Most players in a call** is reached. Rejoin when someone leaves, or raise the limit.                                                                                        |
+| This browser can't join the call                             | The browser lacks what calls need. Use a current Chrome, Edge or other Chromium browser.                                                                                            |
+| The call went on in another tab or window                    | You opened the world twice. Close one of them.                                                                                                                                      |
+| Another module replaced Modular A/V's voice and video client | Another A/V module is enabled, such as LiveKit AVClient. Enable only one.                                                                                                           |
 
 ## Connection
 

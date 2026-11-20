@@ -28,11 +28,11 @@ built in (Foundry's own camera dock).
 
 Or fill the chain in one click, then change any stage:
 
-| Build              | Modules                           | Table size               | Setup                  |
-| ------------------ | --------------------------------- | ------------------------ | ---------------------- |
-| Just our browsers  | P2P, dock                         | Up to 6 players          | Nothing to set         |
-| LiveKit            | LiveKit, dock, noise cancellation | Any size                 | Address and key        |
-| Our own Jitsi Meet | Jitsi, dock                       | What your server handles | Address and app secret |
+| Build              | Modules                           | Table size               | Setup                                  |
+| ------------------ | --------------------------------- | ------------------------ | -------------------------------------- |
+| Just our browsers  | P2P, dock                         | Up to 6 players          | Nothing to set                         |
+| LiveKit            | LiveKit, dock, noise cancellation | Any size                 | Address and key                        |
+| Our own Jitsi Meet | Jitsi, dock                       | What your server handles | Address and app secret, or a room link |
 
 ## Two steps
 

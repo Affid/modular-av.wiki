@@ -2,15 +2,15 @@ The service carries the call. A world runs one at a time; the GM picks it
 in Modular A/V's settings (**Voice and video service**) or in
 [Plan your modules](Plan-Your-Modules).
 
-|                               | [P2P](P2P)                               | [LiveKit](LiveKit)                     | [Jitsi](Jitsi)             |
-| ----------------------------- | ---------------------------------------- | -------------------------------------- | -------------------------- |
-| Server                        | None                                     | LiveKit Cloud (free tier) or your own  | Your own Jitsi Meet        |
-| Table size                    | Up to about 6 players                    | Any size                               | What your server handles   |
-| What you set                  | Nothing                                  | Address, API key and secret            | Address, app id and secret |
-| GM online for players to join | No                                       | Yes                                    | Yes                        |
-| Players see each other's IP   | Yes, unless everything goes through TURN | No                                     | No                         |
-| A GM's block is enforced by   | Everyone else's browser                  | The server, through the player's token | Everyone else's browser    |
-| A screen share's sound        | Yes                                      | Yes                                    | No, the picture only       |
+|                               | [P2P](P2P)                               | [LiveKit](LiveKit)                     | [Jitsi](Jitsi)                             |
+| ----------------------------- | ---------------------------------------- | -------------------------------------- | ------------------------------------------ |
+| Server                        | None                                     | LiveKit Cloud (free tier) or your own  | Your own Jitsi Meet                        |
+| Table size                    | Up to about 6 players                    | Any size                               | What your server handles                   |
+| What you set                  | Nothing                                  | Address, API key and secret            | Address, app id and secret, or a room link |
+| GM online for players to join | No                                       | Yes                                    | Yes, or no with a room link                |
+| Players see each other's IP   | Yes, unless everything goes through TURN | No                                     | No                                         |
+| A GM's block is enforced by   | Everyone else's browser                  | The server, through the player's token | Everyone else's browser                    |
+| A screen share's sound        | Yes                                      | Yes                                    | No, the picture only                       |
 
 ## How the call travels
 
@@ -51,8 +51,11 @@ per other player.
   others, so calls get heavy past a few players.
 - **Larger tables, or the best quality:** LiveKit. LiveKit Cloud has a
   free tier; you can also run your own server.
-- **You already run Jitsi Meet:** Jitsi. Your server needs a few settings
-  it doesn't have by default; see the [Jitsi](Jitsi) page.
+- **You already run Jitsi Meet:** Jitsi. Set up for tokens, your server
+  needs a few settings it doesn't have by default. An open server, as
+  Jitsi installs itself, works by its room link with no changes, but
+  anyone with the link can see and hear the call. See the [Jitsi](Jitsi)
+  page.
 
 meet.jit.si and 8x8's Jitsi as a Service aren't supported, nor is
 Tavern's Patreon LiveKit server (you never get its key and secret).
