@@ -21,8 +21,8 @@ describes, so it changes with it:
   effects keeping the camera off).
 - Services (`modular-av-p2p`, `modular-av-livekit`, `modular-av-jitsi`)
   carry the call; a world runs one.
-- UIs (`modular-av-dock`) show it; themes (`modular-av-dock-vines`)
-  restyle the dock through its theme API.
+- UIs (`modular-av-dock`) show it; themes (`modular-av-dock-vines`,
+  `modular-av-dock-scrolls`) restyle the dock through its theme API.
 - Effects (`modular-av-mic-denoise`, `modular-av-livekit-krisp`,
   `modular-av-audio-reverb`, `modular-av-audio-echo`,
   `modular-av-audio-eq`, `modular-av-audio-radio`,

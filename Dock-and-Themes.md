@@ -108,6 +108,34 @@ layout. Nothing moves when your system asks for reduced motion.
 https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-vines/module.json
 ```
 
+### Scrolls
+
+`modular-av-dock-scrolls` is a wizard's desk, seen from above. In the
+theme list it is **Scrolls (a wizard's desk)**.
+
+Each camera is a picture in a scroll of worn vellum, with a roll at each
+side. Four cut stones in the player's colour hold it open, and they show
+how the player stands: they glow while the player speaks, go dull while
+they're muted, and are cracked and colourless when the player is out of
+the call. A row of pen-drawn signs under the picture lights blue with a
+voice; on your own scroll it lights as far as your level. Each name is
+cut into a plate of bone on the scroll, and the states' icons hang on
+the scroll's left rod.
+
+Docked, floating or in a window of its own, the dock is the desk: dark
+wood, with the header and the voice panel as papers and the buttons as
+cut stones. Where the cameras leave room, a wizard's things lie on it.
+Scattered, each scroll lies on the scene by itself. A scroll takes room,
+so cameras that fill the dock are somewhat smaller than in the dock's own
+look. The theme works in every layout, and nothing moves when your system
+asks for reduced motion.
+
+![Foundry with the dock on the left as a desk of dark wood: four cameras, each in a scroll of vellum held open by cut stones](images/dock-scrolls.png)
+
+```
+https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-scrolls/module.json
+```
+
 ### Making a theme
 
 A theme is a small Foundry module that registers with the dock's API. The
