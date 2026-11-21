@@ -25,6 +25,7 @@ flowchart TB
     vines["dock-vines"]
     scrolls["dock-scrolls"]
     hides["dock-hides"]
+    plates["dock-plates"]
   end
 
   subgraph effects["Effects: any number, optional"]
@@ -45,6 +46,7 @@ flowchart TB
   vines --> dock
   scrolls --> dock
   hides --> dock
+  plates --> dock
   krisp --> livekit
   audiomixer -.-> dock
   core -.-> dock

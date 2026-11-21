@@ -166,6 +166,36 @@ reduced motion.
 https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-hides/module.json
 ```
 
+### Plates
+
+`modular-av-dock-plates` is a fighter's harness, seen from the front. In
+the theme list it is **Plates (a fighter's harness)**.
+
+Each camera sits in a plate of dark, worn steel: hammered, dented, rusty
+in its corners, with a rolled edge and a rib round the picture. A cord in
+the player's colour is laced round the plate. The plate shows how the
+player stands: a voice polishes it, it goes dull and dark while they're
+muted, and it rusts and loses its cord down one side when the player is
+out of the call. A knife lies under your own name, and its blade shines
+as far as your level; no other plate has one. Each name is cut into a
+band of the plate that is left black, and the states' icons stand at the
+plate's upper left corner.
+
+Docked, floating or in a window of its own, the dock is mail over deep
+blue cloth, with the header and the voice panel as larger plates and the
+buttons as small hammered ones. Where the cameras leave room, one of the
+fighter's things shows, the tallest that fits: a mace, a pair of
+gauntlets or a buckler. Scattered, each plate lies over the scene by
+itself. A plate takes room, so cameras that fill the dock are somewhat
+smaller than in the dock's own look. The theme works in every layout,
+and nothing moves when your system asks for reduced motion.
+
+![Foundry with the dock on the left as mail over blue cloth: four cameras, each in a plate of dark steel laced with a coloured cord](images/dock-plates.png)
+
+```
+https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-plates/module.json
+```
+
 ### Making a theme
 
 A theme is a small Foundry module that registers with the dock's API. The
