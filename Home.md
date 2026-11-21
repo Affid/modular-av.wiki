@@ -30,6 +30,7 @@ away from players.
 | `modular-av-dock`           | The camera dock, voice panel and settings window                 | [Dock and themes](Dock-and-Themes)       |
 | `modular-av-dock-vines`     | A theme for the dock: cameras framed in branches and ivy         | [Dock and themes](Dock-and-Themes)       |
 | `modular-av-dock-scrolls`   | A theme for the dock: each camera in a scroll on a wizard's desk | [Dock and themes](Dock-and-Themes)       |
+| `modular-av-dock-hides`     | A theme for the dock: each camera on a hide in a barbarian's hall | [Dock and themes](Dock-and-Themes)       |
 | `modular-av-mic-denoise`    | Noise cancellation: RNNoise, Speex or GTCRN                      | [Noise cancellation](Noise-Cancellation) |
 | `modular-av-livekit-krisp`  | Adds LiveKit's Krisp to noise cancellation, on LiveKit Cloud     | [Noise cancellation](Noise-Cancellation) |
 | `modular-av-audio-mixer`    | A window for your voice's effects; GMs change the table's voices | [Audio mixer](Audio-Mixer)               |

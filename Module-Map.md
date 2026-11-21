@@ -24,6 +24,7 @@ flowchart TB
   subgraph theme["Themes: optional, each player picks one"]
     vines["dock-vines"]
     scrolls["dock-scrolls"]
+    hides["dock-hides"]
   end
 
   subgraph effects["Effects: any number, optional"]
@@ -43,6 +44,7 @@ flowchart TB
   mixer --> core
   vines --> dock
   scrolls --> dock
+  hides --> dock
   krisp --> livekit
   audiomixer -.-> dock
   core -.-> dock

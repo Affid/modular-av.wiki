@@ -136,6 +136,36 @@ asks for reduced motion.
 https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-scrolls/module.json
 ```
 
+### Hides
+
+`modular-av-dock-hides` is the wall of a barbarian's hall, seen from the
+front. In the theme list it is **Hides (a barbarian's hall)**.
+
+Each camera is a picture on a hide, laced with thongs into a frame of
+four poles, with the hide's hair showing past its edge. War paint in the
+player's colour is daubed round the picture. The hide shows how the
+player stands: firelight comes through it while the player speaks, it
+goes dark and dry while they're muted, and the thongs of one corner are
+cut and hang when the player is out of the call. Tally marks under your
+own name fill with your level; no other hide has them. Each name is
+branded into a tag of pale rawhide, and the states' icons hang on the
+frame's left pole.
+
+Docked, floating or in a window of its own, the dock is the wall: dark
+upright timbers, with the header and the voice panel as pieces of hide
+nailed to it and the buttons as the heads of iron nails. Where the
+cameras leave room, a horned skull hangs from a peg. Scattered, each
+frame hangs over the scene by itself. A frame takes room, so cameras
+that fill the dock are somewhat smaller than in the dock's own look. The
+theme works in every layout, and nothing moves when your system asks for
+reduced motion.
+
+![Foundry with the dock on the left as a wall of dark timber: four cameras, each on a hide laced into a frame of poles](images/dock-hides.png)
+
+```
+https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-hides/module.json
+```
+
 ### Making a theme
 
 A theme is a small Foundry module that registers with the dock's API. The
