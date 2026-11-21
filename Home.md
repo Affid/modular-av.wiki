@@ -7,7 +7,7 @@ It reconnects by itself, never shows a state it isn't in (a mute that
 isn't applied, a blur that isn't running), and keeps your server's secret
 away from players.
 
-![Four players' cameras scattered over Foundry's screen, each framed in vine leaves by the vines theme](images/dock-scattered-vines.png)
+![Four players' cameras scattered over Foundry's screen, each in a frame of twisted branches and ivy from the vines theme](images/dock-scattered-vines.png)
 
 ## Start here
 
@@ -28,7 +28,7 @@ away from players.
 | `modular-av-livekit`        | Calls over LiveKit Cloud or your own LiveKit server              | [LiveKit](LiveKit)                       |
 | `modular-av-jitsi`          | Calls over your own Jitsi Meet server                            | [Jitsi](Jitsi)                           |
 | `modular-av-dock`           | The camera dock, voice panel and settings window                 | [Dock and themes](Dock-and-Themes)       |
-| `modular-av-dock-vines`     | A theme for the dock: vine leaves around the cameras             | [Dock and themes](Dock-and-Themes)       |
+| `modular-av-dock-vines`     | A theme for the dock: cameras framed in branches and ivy         | [Dock and themes](Dock-and-Themes)       |
 | `modular-av-mic-denoise`    | Noise cancellation: RNNoise, Speex or GTCRN                      | [Noise cancellation](Noise-Cancellation) |
 | `modular-av-livekit-krisp`  | Adds LiveKit's Krisp to noise cancellation, on LiveKit Cloud     | [Noise cancellation](Noise-Cancellation) |
 | `modular-av-audio-mixer`    | A window for your voice's effects; GMs change the table's voices | [Audio mixer](Audio-Mixer)               |

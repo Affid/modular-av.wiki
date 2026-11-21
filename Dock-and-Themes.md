@@ -83,13 +83,26 @@ blocked and connection states always show.
 
 ### Vines
 
-`modular-av-dock-vines` puts vine leaves around each camera, growing from
-the corner it sits in, with a soft green glow while someone speaks and
-grey leaves while they're muted. It suits the scattered layout best, and
-works in every layout. Its leaves stay still when your system asks for
-reduced motion.
+`modular-av-dock-vines` is a druid's grove. In the theme list it is
+**Vines (a druid's grove)**.
 
-![Cameras scattered to the corners of the screen, with vine leaves around each](images/dock-scattered-vines.png)
+Each camera sits in a frame of twisted branches, with ivy growing from
+one corner. There are four frames, no two the same shape, and a scattered
+camera takes the one for the corner of the screen it sits in. Each name
+hangs under its camera on a strip of bark, so the picture stays clear.
+
+While someone speaks, a soft light in a tint of their colour shows on the
+picture's rim. While they're muted, their leaves turn to autumn, and a
+player who is out of the call has bare stems.
+
+Docked, floating or in a window of its own, the dock is one plant: a
+trunk runs down its free edge, and the cameras hang from it on lianas.
+The plant takes room, so cameras there are somewhat smaller than in the
+dock's own look. The dock offers its scattered layout when you choose the
+theme, where the frames have the most room, and the theme works in every
+layout. Nothing moves when your system asks for reduced motion.
+
+![Four cameras scattered to the corners of the screen, each in an uneven frame of twisted branches with ivy growing from its corner](images/dock-scattered-vines.png)
 
 ```
 https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-vines/module.json
