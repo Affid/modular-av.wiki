@@ -26,6 +26,8 @@ flowchart TB
     scrolls["dock-scrolls"]
     hides["dock-hides"]
     plates["dock-plates"]
+    mirrors["dock-mirrors"]
+    strongbox["dock-strongbox"]
   end
 
   subgraph effects["Effects: any number, optional"]
@@ -47,6 +49,8 @@ flowchart TB
   scrolls --> dock
   hides --> dock
   plates --> dock
+  mirrors --> dock
+  strongbox --> dock
   krisp --> livekit
   audiomixer -.-> dock
   core -.-> dock

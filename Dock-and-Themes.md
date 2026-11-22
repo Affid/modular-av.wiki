@@ -196,6 +196,69 @@ and nothing moves when your system asks for reduced motion.
 https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-plates/module.json
 ```
 
+### Mirrors
+
+`modular-av-dock-mirrors` is a warlock's black mirror. In the theme list
+it is **Mirrors (a warlock's black mirror)**.
+
+The whole dock is one pane of old black glass in a worn, tarnished silver
+frame, and gaunt spirit hands reach out of the glass to hold each camera
+by its sides, in two grips that take turns. The glass shows how the
+player stands: a violet light wells up round the hands while the player
+speaks, breath fogs the glass while they're muted, the hands' grip goes
+slack while they're deafened, and out of the call the mirror is smoked
+and cracked and the hands let go. A camera that is off is black glass
+reflecting a window. Nine marks cut into the glass above your own camera
+light with your level. Each name is lettered on the glass, with the
+player's colour as a cut gem before it.
+
+The header, the voice panel and the buttons are panes of the same glass
+in silver bezels. Where the cameras leave room, a hand holds up a
+contract by its top edge, and with more room a second hand offers the
+quill. Scattered, each camera is held in its own pane over the scene. The
+hands take room, so cameras that fill the dock are somewhat smaller than
+in the dock's own look. The theme works in every layout, and nothing
+moves when your system asks for reduced motion.
+
+![Foundry with the dock on the left as a black mirror: four cameras, each held at its sides by clawed hands reaching out of the glass](images/dock-mirrors.png)
+
+```
+https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-mirrors/module.json
+```
+
+### Strongbox
+
+`modular-av-dock-strongbox` is a rogue's locked box, seen from the front.
+In the theme list it is **Strongbox (a rogue's locked box)**.
+
+The dock is the front of a box of dark oiled boards in a forged iron band,
+with folded iron brackets on its corners and a padlock hanging from the
+header. Each camera is a window bound in an iron strap with a lock over
+its top edge; three kinds of lock take turns, so neighbours differ. The
+lock shows how the player stands: the lamp inside the box shines amber
+through the keyhole while the player speaks, and gutters on a poor link;
+while they're muted an iron shutter slides down and a padlock hangs on
+the hasp; while they're deafened a rag is stuffed into the keyhole; out
+of the call the lock is forced and the window goes dark. A camera that is
+off shows the box's padded velvet lining. Your level is the lamp's flame
+seen through a slot under your own camera. Each name is stencilled in
+pale paint on the boards.
+
+The buttons are forged iron plates, and a pressed one sinks into its rim.
+Where the cameras leave room, a rogue's things come onto the bare boards:
+a knife stuck in the wood, then a ring of lockpicks, then keys on a nail,
+then a rope with a grappling hook. Scattered, each window sits on its own
+panel of boards over the scene. A window takes room, so cameras that fill
+the dock are somewhat smaller than in the dock's own look. The theme
+works in every layout, and nothing moves when your system asks for
+reduced motion.
+
+![Foundry with the dock on the left as the front of a strongbox: four cameras, each a window strapped in iron with a different lock](images/dock-strongbox.png)
+
+```
+https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-strongbox/module.json
+```
+
 ### Making a theme
 
 A theme is a small Foundry module that registers with the dock's API. The
