@@ -70,6 +70,7 @@ module, which ones the world runs, and gives the links for the rest.
 | `modular-av-dock-plates`    | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-plates/module.json`    |
 | `modular-av-dock-mirrors`   | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-mirrors/module.json`   |
 | `modular-av-dock-strongbox` | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-strongbox/module.json` |
+| `modular-av-dock-spaceship` | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-spaceship/module.json` |
 | `modular-av-mic-denoise`    | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-mic-denoise/module.json`    |
 | `modular-av-livekit-krisp`  | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-livekit-krisp/module.json`  |
 | `modular-av-audio-mixer`    | `https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-audio-mixer/module.json`    |

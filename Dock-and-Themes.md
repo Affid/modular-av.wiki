@@ -259,6 +259,40 @@ reduced motion.
 https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-strongbox/module.json
 ```
 
+### Spaceship
+
+`modular-av-dock-spaceship` is the hold of a worn cargo hauler. In the
+theme list it is **Spaceship (a cargo hauler's hold)**.
+
+The dock is a bulkhead of grey-green painted steel sheets, riveted,
+chipped and edged in angle steel, and each camera is a small CRT monitor
+in a chipped yellow steel case screwed to it, behind curved dusty glass.
+Each name is lit on a green segment readout in the monitor's chin and
+slides along it when it is long. The monitor shows how the player stands:
+a voice drives the readout full and lights the TX lamp beside it; while
+they're muted two strips of gaffer tape cross the grille; while they're
+deafened the headset hangs on the case; a poor link snows in the tube's
+margin; out of the call the set is off. A camera that is off shows the
+tube lit with no picture. The player's colour is a strip of tape on the
+case's corner, and your level is a column of green segments in your own
+monitor's side.
+
+The header and the voice panel are gunmetal plates riveted on, with a
+pilot lamp for the call: green in it, amber while joining, red once it
+has ended. The buttons are rubber keys, and those that latch light an LED
+when the key is down. Where the cameras leave room, a roll of tape, a
+wrench, a clipboard and a fire extinguisher hang on tool rails on the
+bulkhead. Scattered, each monitor stands on its own over the scene. A
+monitor's case takes room, so cameras that fill the dock are somewhat
+smaller than in the dock's own look. The theme works in every layout,
+and nothing moves when your system asks for reduced motion.
+
+![Foundry with the dock on the left as a cargo hold's bulkhead: four cameras, each in a small yellow CRT monitor with its name on a green readout](images/dock-spaceship.png)
+
+```
+https://raw.githubusercontent.com/Affid/modular-av/manifests/modular-av-dock-spaceship/module.json
+```
+
 ### Making a theme
 
 A theme is a small Foundry module that registers with the dock's API. The

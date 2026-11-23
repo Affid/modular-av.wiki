@@ -28,6 +28,7 @@ flowchart TB
     plates["dock-plates"]
     mirrors["dock-mirrors"]
     strongbox["dock-strongbox"]
+    spaceship["dock-spaceship"]
   end
 
   subgraph effects["Effects: any number, optional"]
@@ -51,6 +52,7 @@ flowchart TB
   plates --> dock
   mirrors --> dock
   strongbox --> dock
+  spaceship --> dock
   krisp --> livekit
   audiomixer -.-> dock
   core -.-> dock

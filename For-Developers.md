@@ -24,7 +24,8 @@ describes, so it changes with it:
 - UIs (`modular-av-dock`) show it; themes (`modular-av-dock-vines`,
   `modular-av-dock-scrolls`, `modular-av-dock-hides`,
   `modular-av-dock-plates`, `modular-av-dock-mirrors`,
-  `modular-av-dock-strongbox`) restyle the dock through its theme API.
+  `modular-av-dock-strongbox`, `modular-av-dock-spaceship`) restyle the
+  dock through its theme API.
 - Effects (`modular-av-mic-denoise`, `modular-av-livekit-krisp`,
   `modular-av-audio-reverb`, `modular-av-audio-echo`,
   `modular-av-audio-eq`, `modular-av-audio-radio`,
