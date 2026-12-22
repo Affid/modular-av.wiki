@@ -103,7 +103,7 @@ strength and image, and your volume for each other player.
 What belongs to the machine stays with that browser: your microphone's
 sensitivity, the voice gate's fallback, your camera's resolution, the mic
 boost's level, the camera effects you turn on, blur and Krisp quality,
-and your devices.
+camera backgrounds you added from your computer, and your devices.
 
 If you used Modular A/V before version 0.12, what this browser kept
 moves to your user once, the first time you load a game, unless your

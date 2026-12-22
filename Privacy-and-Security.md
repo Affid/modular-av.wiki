@@ -58,6 +58,12 @@ Noise cancellation, the voice effects and camera backgrounds run in
 your browser; no audio or video goes anywhere for them, and their files
 come with the modules.
 
+A camera background you [add from your
+computer](Camera-Background#your-own-images) stays in your browser, and
+so does its file name. Anyone who uses the same browser, or a module you
+install, could find it there. The address of an image from the web is
+kept with your Foundry user, which every player's browser can read.
+
 Krisp is the exception: it downloads LiveKit's package and models, and
 reports its use to your LiveKit Cloud project.
 See [Noise cancellation](Noise-Cancellation).
