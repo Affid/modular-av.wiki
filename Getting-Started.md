@@ -1,5 +1,13 @@
-Modular A/V needs Foundry VTT v14 or later. Chrome, Edge and other
-Chromium browsers run everything; Firefox and Safari aren't tested yet.
+Modular A/V needs Foundry VTT v14, or v13 from build 351. Chrome, Edge
+and other Chromium browsers run everything; Firefox and Safari aren't
+tested yet.
+
+On v13 you need version 0.18.0 or later of the modules. It passes the same
+tests there as on v14, with the D&D 5e system, but hasn't been through a
+real session that we know of: please
+[report](https://github.com/Affid/modular-av/issues) anything odd. v14
+stays the main version. If a later release needs v14, your v13 world keeps
+the last one that runs there.
 
 There are two ways in: the starter set, which installs a ready setup, or
 your own pick of modules.

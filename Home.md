@@ -1,7 +1,7 @@
-Modular A/V is voice and video for Foundry VTT (v14 and later), built from
-modules you pick: a core, the service your table talks through, the look
-of the camera dock, effects for your microphone and camera, and a mixer
-for your voice.
+Modular A/V is voice and video for Foundry VTT (v14, and v13 from build
+351), built from modules you pick: a core, the service your table talks
+through, the look of the camera dock, effects for your microphone and
+camera, and a mixer for your voice.
 
 It reconnects by itself, never shows a state it isn't in (a mute that
 isn't applied, a blur that isn't running), and keeps your server's secret
